@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Electronics Store</title>
+    <link rel="icon" href="360_F_257168460_AwhicdEIavp7bdCbHXyTaBTHnBoBcZad.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="config.js?v=1"></script>
+    <script src="script.js?v=5" defer></script>
+</head>
+<body>
+    <div class="login-container">
+        <div id="auth-container" style="position:absolute; top:16px; right:16px;"></div>
+        <div id="login-panel" class="login-content">
+            <img class="auth-logo" src="360_F_257168460_AwhicdEIavp7bdCbHXyTaBTHnBoBcZad.jpg" alt="Electronics Store logo">
+            <h2>Sign in to your account</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="cta-button">Sign In</button>
+            </form>
+            <div class="auth-divider"><span>or</span></div>
+            <div id="google-login-button" class="google-login-button"></div>
+            <p>Don't have an account? <a href="#" onclick="showSignup()">Create one now</a></p>
+        </div>
+
+        <div id="signup-panel" class="login-content" style="display: none;">
+            <img class="auth-logo" src="360_F_257168460_AwhicdEIavp7bdCbHXyTaBTHnBoBcZad.jpg" alt="Electronics Store logo">
+            <h2>Create your account</h2>
+            <form id="signup-form-element">
+                <div class="form-group">
+                    <label for="new-username">Username</label>
+                    <input type="text" id="new-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="new-password">Password</label>
+                    <input type="password" id="new-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <button type="submit" class="cta-button">Create Account</button>
+            </form>
+            <div class="auth-divider"><span>or</span></div>
+            <div id="google-signup-button" class="google-login-button"></div>
+            <p>Already have an account? <a href="#" onclick="showLogin()">Sign in</a></p>
+        </div>
+    </div>
+</body>
+</html>

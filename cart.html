@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Electronics Store</title>
+    <link rel="icon" href="360_F_257168460_AwhicdEIavp7bdCbHXyTaBTHnBoBcZad.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js?v=1"></script>
+    <script src="script.js?v=5" defer></script>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="360_F_257168460_AwhicdEIavp7bdCbHXyTaBTHnBoBcZad.jpg" alt="Electronics Store logo">
+                <span>Electronics Store</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#products">Products</a></li>
+                    <li><a href="#cart">Cart</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <div id="cart-icon">
+                    <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="cart">
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items">
+                <!-- Cart items will be loaded here -->
+            </div>
+            <div class="cart-total">
+                <p>Total: <span id="total">PKR 0</span></p>
+                <button onclick="window.location.href='index.html'" class="cta-button">Continue Shopping</button>
+            </div>
+        </section>
+
+        <section id="checkout">
+            <h2>Checkout</h2>
+            <form id="checkout-form">
+                <div class="checkout-grid">
+                    <div class="checkout-section">
+                        <h3>Customer Details</h3>
+                        <div class="form-group">
+                            <label for="cust-name">Name</label>
+                            <input type="text" id="cust-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-email">Email</label>
+                            <input type="email" id="cust-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-phone">Phone</label>
+                            <input type="tel" id="cust-phone" required>
+                        </div>
+                    </div>
+                    <div class="checkout-section">
+                        <h3>Shipping Address</h3>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <textarea id="address" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="zip">ZIP Code</label>
+                            <input type="text" id="zip" required>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="cta-button">Place Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 Electronics Store. All rights reserved.</p>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
